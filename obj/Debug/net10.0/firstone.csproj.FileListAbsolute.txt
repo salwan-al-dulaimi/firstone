@@ -95,3 +95,4 @@
 /home/slawan/Code/firstone/obj/Debug/net10.0/firstone.pdb
 /home/slawan/Code/firstone/obj/Debug/net10.0/firstone.genruntimeconfig.cache
 /home/slawan/Code/firstone/obj/Debug/net10.0/ref/firstone.dll
+/home/slawan/Code/firstone/obj/Debug/net10.0/firstone.sourcelink.json
